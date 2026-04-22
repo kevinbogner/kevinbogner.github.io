@@ -3,7 +3,7 @@ main:
   - title: "Security Framework for Quantum Distance-Bounding"
     authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
     conference_short: QIP Journal
-    conference: "Quantum Information Processing, 2026."
+    conference: "Quantum Information Processing Journal, 2026."
     pdf: /assets/pdf/sec-analysis.pdf
     # bibtex:
     # code:

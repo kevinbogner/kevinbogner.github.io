@@ -22,3 +22,11 @@ My research focuses on:
 {% include_relative _includes/publications.md %}
 
 {% include_relative _includes/talks.md %}
+
+## Teaching
+
+- Teaching Assistant, [Discrete Mathematics and Algorithms](https://onderwijsaanbod.kuleuven.be/syllabi/v/e/H0R05A), KU Leuven, 2026.
+
+## Academic Service
+
+- Artifact Evaluation Reviewer, [NDSS 2026](https://www.ndss-symposium.org).

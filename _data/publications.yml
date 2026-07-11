@@ -1,5 +1,16 @@
 main:
 
+  - title: "Tight Quantum Distance-Bounding with Conditional Terrorist-Fraud Resistance"
+    authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
+    conference_short: QCE'26
+    conference: "IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 2026."
+    pdf: /assets/pdf/qce2026_tf_qdb.pdf
+    # bibtex:
+    # code:
+    # page:
+    image: ./assets/img/tf_qdb_protocol_preview.png
+    # notes:
+
   - title: "Security Framework for Quantum Distance-Bounding"
     authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
     conference_short: QIP Journal

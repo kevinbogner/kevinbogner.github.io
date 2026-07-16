@@ -1,5 +1,16 @@
 main:
 
+  - title: "Security Evaluation of Quantum Distance-Bounding Protocols via Semidefinite Programming"
+    authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
+    conference_short: arXiv
+    conference: "arXiv preprint arXiv:2607.13464, 2026."
+    pdf: /assets/pdf/sdp_qdb.pdf
+    # bibtex:
+    code: https://github.com/kevinbogner/qdb-benchmark
+    # page:
+    image: ./assets/img/sdp_calibration_sweep.png
+    # notes:
+
   - title: "Tight Quantum Distance-Bounding with Conditional Terrorist-Fraud Resistance"
     authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
     conference_short: QCE'26

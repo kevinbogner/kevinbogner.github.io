@@ -1,5 +1,16 @@
 main:
 
+  - title: "Robust logarithmic lower bound on shared-resource cost for f-routing"
+    authors: "<strong>Kevin Bogner</strong>"
+    conference_short: arXiv
+    conference: "arXiv preprint arXiv:2608.05775, 2026."
+    pdf: /assets/pdf/f_routing.pdf
+    # bibtex:
+    code: https://github.com/kevinbogner/f-routing-lean
+    # page:
+    image: ./assets/img/f_routing_protocol.png
+    # notes:
+
   - title: "Security Evaluation of Quantum Distance-Bounding Protocols via Semidefinite Programming"
     authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
     conference_short: arXiv
@@ -9,17 +20,6 @@ main:
     code: https://github.com/kevinbogner/qdb-benchmark
     # page:
     image: ./assets/img/sdp_calibration_sweep.png
-    # notes:
-
-  - title: "Tight Quantum Distance-Bounding with Conditional Terrorist-Fraud Resistance"
-    authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée, Bart Preneel"
-    conference_short: QCE'26
-    conference: "IEEE International Conference on Quantum Computing and Engineering (QCE 2026), 2026."
-    pdf: /assets/pdf/qce2026_tf_qdb.pdf
-    # bibtex:
-    # code:
-    # page:
-    image: ./assets/img/tf_qdb_protocol_preview.png
     # notes:
 
   - title: "Security Framework for Quantum Distance-Bounding"
@@ -42,26 +42,4 @@ main:
     code: https://github.com/kevinbogner/noise-est-sim
     # page:
     image: ./assets/img/noise_est_policy_plane.png
-    # notes:
-
-  - title: "Continuous Variable Quantum Distance Bounding"
-    authors: "<strong>Kevin Bogner</strong>, Aysajan Abidin, Dave Singelée"
-    conference_short: INFOCOM WS'25
-    conference: "IEEE INFOCOM 2025 Workshop, 2025."
-    pdf: /assets/pdf/infocom2025_cv_qdb.pdf
-    # bibtex:
-    code: https://github.com/kevinbogner/quantum_distance_bounding/tree/main/cv
-    # page:
-    image: ./assets/img/teaser_example_2.png
-    # notes:
-
-  - title: "Entangled States and Bell's Inequality: A New Approach to Quantum Distance Bounding"
-    authors: "<strong>Kevin Bogner</strong>, Dave Singelée, Aysajan Abidin"
-    conference_short: QSNS'24
-    conference: "Workshop on Quantum-Secure Networks and Systems, 2024."
-    pdf: /assets/pdf/qsns2024_entangled_states.pdf
-    # bibtex: 
-    code: https://github.com/kevinbogner/quantum_distance_bounding/tree/main/e91
-    # page:
-    image: ./assets/img/teaser_example.png
     # notes:

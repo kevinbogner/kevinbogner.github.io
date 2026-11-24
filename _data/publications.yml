@@ -1,5 +1,16 @@
 main:
 
+  - title: "Linear entanglement suffices for f-routing"
+    authors: "<strong>Kevin Bogner</strong>"
+    conference_short: arXiv
+    conference: "arXiv preprint arXiv:2611.30947, 2026."
+    pdf: /assets/pdf/linear_routing.pdf
+    # bibtex:
+    code: https://github.com/kevinbogner/linear-routing-lean
+    # page:
+    image: ./assets/img/linear_routing_protocol.png
+    # notes:
+
   - title: "Robust logarithmic lower bound on shared-resource cost for f-routing"
     authors: "<strong>Kevin Bogner</strong>"
     conference_short: arXiv

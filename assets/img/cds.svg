@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 170" width="264" height="170">
+  <style>
+    text { font: 13.5px Charter, "Bitstream Charter", "Sitka Text", Cambria, serif; font-size-adjust: .481; text-anchor: middle; fill: #1a1a1a; }
+    tspan { font-style: italic; }
+    path, rect { fill: none; stroke: #1a1a1a; stroke-width: 1.25; }
+    rect { fill: #f4f4f4; }
+  </style>
+  <!-- Alice, her input and the secret -->
+  <path d="M8.75 17V30M68.75 17V30"/>
+  <text x="8.75" y="11"><tspan>x</tspan></text>
+  <text x="68.75" y="11">secret</text>
+  <rect x=".75" y="30" width="76" height="26" rx="3"/>
+  <text x="38.75" y="47.5">Alice</text>
+  <!-- Bob and his input -->
+  <path d="M255.25 17V30"/>
+  <text x="255.25" y="11"><tspan>y</tspan></text>
+  <rect x="187.25" y="30" width="76" height="26" rx="3"/>
+  <text x="225.25" y="47.5">Bob</text>
+  <!-- shared randomness and the two messages -->
+  <path style="stroke-width: 1.5; stroke-dasharray: 5 4.591" d="M76.75 43H187.25"/>
+  <text x="132" y="34">randomness</text>
+  <path d="M44 56L112 102V113.8m-3-5.2l3 5.2l3-5.2M220 56L152 102V113.8m-3-5.2l3 5.2l3-5.2"/>
+  <text x="132" y="68.5">messages</text>
+  <!-- the referee, who also knows x and y -->
+  <path d="M80 128H94M132 141V153"/>
+  <text x="75" y="132" style="text-anchor: end"><tspan>x</tspan>, <tspan>y</tspan></text>
+  <rect x="94" y="115" width="76" height="26" rx="3"/>
+  <text x="132" y="132.5">Referee</text>
+  <text x="132" y="166">secret if <tspan dx="1.5">f</tspan>(<tspan>x</tspan>,&#8201;<tspan>y</tspan>)&#8201;=&#8201;1</text>
+</svg>

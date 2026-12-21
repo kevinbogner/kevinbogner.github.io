@@ -20,7 +20,7 @@
   <path style="stroke-width: 1.5; stroke-dasharray: 5 4.591" d="M76.75 43H187.25"/>
   <text x="132" y="34">randomness</text>
   <path d="M44 56L112 102V113.8m-3-5.2l3 5.2l3-5.2M220 56L152 102V113.8m-3-5.2l3 5.2l3-5.2"/>
-  <text x="132" y="68.5">messages</text>
+  <text x="132" y="78.5">messages</text>
   <!-- the referee, who also knows x and y -->
   <path d="M80 128H94M132 141V153"/>
   <text x="75" y="132" style="text-anchor: end"><tspan>x</tspan>, <tspan>y</tspan></text>

@@ -18,19 +18,13 @@ kevin.bogner (at) kuleuven.be
 
 ## Research
 
-I work on quantum and information-theoretic cryptography. I study how much communication, randomness and entanglement these three tasks need.
+I work on quantum and information-theoretic cryptography. I study how much communication, randomness and entanglement these three tasks need:
 
-<div class="cds" markdown="1">
+<img class="figure" src="/assets/img/cds.svg" alt="CDS: Alice holds x and a secret, Bob holds y, and they share randomness. Each sends one message to a referee, who gets the secret if f(x,y) = 1.">
 
-**Conditional disclosure of secrets (CDS).** Alice and Bob share random bits. Each sends one message to a referee who knows their inputs *x* and *y*. If the inputs satisfy a rule *f*, such as <span class="nowrap">*x* = *y*</span>, the referee learns Alice’s secret. Otherwise, the messages reveal nothing about the secret.
-
-<img class="figure" src="/assets/img/cds.svg" width="264" height="170" alt="Alice and Bob share random bits. The referee knows both inputs and uses the two messages to recover the secret when f(x, y) = 1.">
-
-</div>
-
-**Quantum CDS.** Alice and Bob can share entanglement and send quantum messages. The secret can be a bit or a qubit.
-
-***f*-routing.** Alice and Bob exchange messages simultaneously. The rule *f* decides which of them must recover Alice’s qubit. This task models attacks on quantum position verification.
+- **CDS**, conditional disclosure of secrets: a referee learns a secret if <span class="nowrap">*f*(*x*,*y*) = 1</span> and nothing otherwise.
+- **Quantum CDS**: CDS with shared entanglement, quantum messages and a classical or quantum secret.
+- ***f*-routing** models attacks on quantum position verification. There is no referee. Instead, a qubit must end up with Alice or Bob, depending on *f*(*x*,*y*).
 
 ## Selected papers
 

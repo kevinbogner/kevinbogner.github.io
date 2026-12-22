@@ -2,7 +2,7 @@
 layout: homepage
 ---
 
-<img class="photo" src="/assets/img/avatar.jpeg" width="496" height="508" alt="">
+<img class="photo" src="/assets/img/avatar.jpeg" width="496" height="508" alt="Photo of Kevin Bogner">
 
 # Kevin Bogner
 
@@ -22,9 +22,9 @@ I work on quantum and information-theoretic cryptography. I study how much commu
 
 <img class="figure" src="/assets/img/cds.svg" alt="CDS: Alice holds x and a secret, Bob holds y, and they share randomness. Each sends one message to a referee, who gets the secret if f(x,y) = 1.">
 
-- **CDS**, conditional disclosure of secrets: a referee learns a secret if <span class="nowrap">*f*(*x*,*y*) = 1</span> and nothing otherwise.
+- **CDS**, conditional disclosure of secrets: a referee learns a secret if <span class="nowrap">*f*(*x*,&thinsp;*y*) = 1</span> and nothing otherwise.
 - **Quantum CDS**: CDS with shared entanglement, quantum messages and a classical or quantum secret.
-- ***f*-routing** models attacks on quantum position verification. There is no referee. Instead, a qubit must end up with Alice or Bob, depending on *f*(*x*,*y*).
+- ***f*-routing** models attacks on quantum position verification. There is no referee. Instead, a qubit must end up with Alice or Bob, depending on <span class="nowrap">*f*(*x*,&thinsp;*y*)</span>.
 
 ## Selected papers
 
